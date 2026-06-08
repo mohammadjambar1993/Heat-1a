@@ -1,0 +1,17 @@
+desktop.ini
+History
+__Previews
+*Logs*
+*.htm
+Project Outputs*
+Drill Files*
+eBOM Files*
+Gerber*
+*.log
+*.PrjPCBStructure
+*.drc
+*.step
+*.dxf
+*.zip
+Pick and Place*
+*.xlsx
